@@ -1,0 +1,7 @@
+name: Cindy E2E fixture
+on: [pull_request, push]
+jobs:
+  fixture-ci:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Fixture check passed"
