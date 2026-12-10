@@ -1,0 +1,1 @@
+Public fixture for verifying that ordinary Cindy sessions do not relay a PR follow-up event.
