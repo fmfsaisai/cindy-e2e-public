@@ -1,0 +1,1 @@
+Public fixture for the Cindy scheduler hook follow-up test (worker).
